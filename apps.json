@@ -1,1 +1,172 @@
-{"name": "叶子🍃", "identifier": "com.ggjff.yezi.source", "sourceURL": "https://raw.githubusercontent.com/ggjff/yezi-source/main/apps.json", "apps": [], "news": []}
+{
+  "name": "叶子🍃",
+  "identifier": "com.ggjff.yezi.source",
+  "subtitle": "微光 / 知简 / 足扑 / 简雅",
+  "description": "叶子🍃自写应用的 SideStore 源，每次发布新版自动同步。",
+  "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+  "website": "https://github.com/ggjff/yezi-source",
+  "sourceURL": "https://raw.githubusercontent.com/ggjff/yezi-source/main/apps.json",
+  "apps": [
+    {
+      "buildVersion": "20",
+      "bundleIdentifier": "com.ggjff.weiguang",
+      "developerName": "ggjff",
+      "downloadURL": "https://github.com/ggjff/weiguang/releases/download/v0.1.20/Weiguang.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/weiguang/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "localizedDescription": "原生 SwiftUI 微博客户端（核心版）：登录、推荐/关注、详情评论、发微博、主页、搜索热搜。最低 iOS 18.4。",
+      "name": "微光",
+      "size": 658015,
+      "version": "0.1.20",
+      "versionDate": "2026-12-15T06:50:44Z",
+      "versions": [
+        {
+          "version": "0.1.20",
+          "buildVersion": "20",
+          "date": "2026-12-15T06:50:44Z",
+          "downloadURL": "https://github.com/ggjff/weiguang/releases/download/v0.1.20/Weiguang.ipa",
+          "size": 658015,
+          "localizedDescription": "- 每次更新自动涨版本号\n- 源里补上图标\n- README 增加 Telegram 频道链接"
+        }
+      ]
+    },
+    {
+      "buildVersion": "71",
+      "bundleIdentifier": "com.ggjff.zhijian",
+      "developerName": "ggjff",
+      "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.71/Zhijian.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.71",
+      "localizedDescription": "原生 SwiftUI 知乎客户端（核心版）：推荐/热榜/关注、问题与回答详情、评论、搜索、个人页。最低 iOS 18.4。",
+      "name": "知简",
+      "size": 1251362,
+      "version": "0.1.71",
+      "versionDate": "2026-12-15T22:24:19Z",
+      "versions": [
+        {
+          "version": "0.1.71",
+          "buildVersion": "71",
+          "date": "2026-12-15T22:24:19Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.71/Zhijian.ipa",
+          "size": 1251362,
+          "localizedDescription": "- 新增过滤与推荐设置（盐选/广告/学堂/引流/机构号等开关，含长按不感兴趣开关）\n- 回答页改为连续滚动，下一个回答直接接上\n- 首页信息流可选卡片/虚线列表（外观设置）\n- 图标底色改浅米白\n- 我的页头像内缩"
+        },
+        {
+          "version": "0.1.47",
+          "buildVersion": "47",
+          "date": "2026-12-15T13:49:06Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.47/Zhijian.ipa",
+          "size": 1307338,
+          "localizedDescription": "- 信息流长按可不感兴趣\n- 表情贴纸渲染（[doge] 等）"
+        },
+        {
+          "version": "0.1.46",
+          "buildVersion": "46",
+          "date": "2026-12-15T13:30:58Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.46/Zhijian.ipa",
+          "size": 1287850,
+          "localizedDescription": "- 修复回答页上下滑动切换失效\n- 收藏先入默认收藏夹，浮窗可改选（3秒自动消失）；设置可设默认收藏夹\n- 回答切换动画优化：底部露出下一个回答预览，上拉自然接上\n- 回答页作者栏新增关注/取关按钮\n- 设置新增外观页（主题/字号/banner 图开关）"
+        },
+        {
+          "version": "0.1.45",
+          "buildVersion": "45",
+          "date": "2026-12-15T13:00:18Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.45/Zhijian.ipa",
+          "size": 1230265,
+          "localizedDescription": "- 去掉回答卡片视图设置\n- 回答页去掉底部收藏/评论行（用浮动胶囊）\n- 浮动胶囊图标改黑色\n- 修复评论图片显示为「查看图片」链接\n- 修复搜索结果顶部空白行"
+        },
+        {
+          "version": "0.1.44",
+          "buildVersion": "44",
+          "date": "2026-12-15T12:43:37Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.44/Zhijian.ipa",
+          "size": 1230419,
+          "localizedDescription": "- 评论区支持展示图片\n- 设置新增正文字号（小/标准/大/特大）\n- 回答页右下角浮动评论与更多菜单（赞同/收藏/复制链接/分享）"
+        },
+        {
+          "version": "0.1.43",
+          "buildVersion": "43",
+          "date": "2026-12-15T12:30:37Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.43/Zhijian.ipa",
+          "size": 1204859,
+          "localizedDescription": "- 设置新增回答卡片视图开关\n- 「我的」banner 头像缩小并右移，不再贴边裁切\n- 页码指示缩小并移到 IP 属地右边\n- 修复搜索页搜索框下方空白占位"
+        },
+        {
+          "version": "0.1.42",
+          "buildVersion": "42",
+          "date": "2026-12-15T11:46:26Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.42/Zhijian.ipa",
+          "size": 1198351,
+          "localizedDescription": "- 「我的」banner 加高，图片上下裁切更少\n- 右划返回改为系统跟手动画（露出上一页）"
+        },
+        {
+          "version": "0.1.41",
+          "buildVersion": "41",
+          "date": "2026-12-15T11:36:32Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.41/Zhijian.ipa",
+          "size": 1199320,
+          "localizedDescription": "- 新增通知中心（分类/未读/全部已读），「我的」页入口带未读角标\n- 新增浏览历史：回答/文章/问题/想法自动记录（最多 200 条），「我的」可查看、删单条、清空，设置里可关记录\n- 新增外观设置：跟随系统/浅色/深色\n- 个人页点关注/粉丝数字可看关注与粉丝列表，可直接关注/取消关注\n- 收藏夹管理：新建/编辑/删除收藏夹（名称、描述、公开/私密），收藏夹内左滑移出内容\n- 回答/文章详情收藏按钮可取消收藏\n- 楼中楼默认展示3条，更多折叠\n- 修复展开楼中楼误触点赞\n- 右划返回改为跟手动画\n- 修复搜索页顶部空位\n- 去掉首页收藏入口（收藏夹在「我的」里）\n- 首页不显示标题文字，推荐/关注切换移到左上角与搜索同排，右上角新增收藏夹入口\n- 新增「我的收藏夹」：收藏夹列表与内容浏览，首页星标和「我的」页均可进入\n- 「我的」页退出登录移到最下边并加二次确认，避免误触\n- 「我的」页顶部加上官方 App 同款 banner 图，头像和名称叠在 banner 左下角，名称后加三角符号、点名称进个人页，顶部不再显示「我的」标题\n- 源图标更新为行书「知」（图标换新链接，刷新源即可看到新图标）\n- 源更新内容只显示当前版本，历史版本保留在源里\n- 修复已收藏回答底部收藏按钮无变化：收藏状态多位置解析，已收藏显示实心橙星和「已收藏」\n- 新增缓存上限设置（默认 500 MB，可选 100 MB/200 MB/1 GB/2 GB/不限制），超过上限启动时自动清理\n- 「我的」页版本、协议和声明收进「关于」，版本号改为显示 App 实际版本\n- 修复回答页长标题溢出顶部栏压到状态栏：改自绘顶部栏，标题多行向下展开\n- 回答页改上下滑动切换：正文滚到底继续上滑看下一个、滚到顶下拉看上一个；右边缘加可拖动位置的下滑按钮，点按看下一个回答，长回答不用滑到底；去掉左上角返回按钮，左边缘向右滑返回"
+        },
+        {
+          "version": "0.1.39",
+          "buildVersion": "39",
+          "date": "2026-12-15T10:54:35Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.39/Zhijian.ipa",
+          "size": 1088244,
+          "localizedDescription": "- 楼中楼默认展示3条，更多折叠\n- 修复展开楼中楼误触点赞\n- 右划返回改为跟手动画\n- 修复搜索页顶部空位\n- 去掉首页收藏入口（收藏夹在「我的」里）\n- 首页不显示标题文字，推荐/关注切换移到左上角与搜索同排，右上角新增收藏夹入口\n- 新增「我的收藏夹」：收藏夹列表与内容浏览，首页星标和「我的」页均可进入\n- 「我的」页退出登录移到最下边并加二次确认，避免误触\n- 「我的」页顶部加上官方 App 同款 banner 图，头像和名称叠在 banner 左下角，名称后加三角符号、点名称进个人页，顶部不再显示「我的」标题\n- 源图标更新为行书「知」（图标换新链接，刷新源即可看到新图标）\n- 源更新内容只显示当前版本，历史版本保留在源里\n- 修复已收藏回答底部收藏按钮无变化：收藏状态多位置解析，已收藏显示实心橙星和「已收藏」\n- 新增缓存上限设置（默认 500 MB，可选 100 MB/200 MB/1 GB/2 GB/不限制），超过上限启动时自动清理\n- 「我的」页版本、协议和声明收进「关于」，版本号改为显示 App 实际版本\n- 修复回答页长标题溢出顶部栏压到状态栏：改自绘顶部栏，标题多行向下展开\n- 回答页改上下滑动切换：正文滚到底继续上滑看下一个、滚到顶下拉看上一个；右边缘加可拖动位置的下滑按钮，点按看下一个回答，长回答不用滑到底；去掉左上角返回按钮，左边缘向右滑返回"
+        },
+        {
+          "version": "0.1.38",
+          "buildVersion": "38",
+          "date": "2026-12-15T10:26:20Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.38/Zhijian.ipa",
+          "size": 1085451,
+          "localizedDescription": "- 首页不显示标题文字，推荐/关注切换移到左上角与搜索同排，右上角新增收藏夹入口\n- 新增「我的收藏夹」：收藏夹列表与内容浏览，首页星标和「我的」页均可进入\n- 「我的」页退出登录移到最下边并加二次确认，避免误触\n- 「我的」页顶部加上官方 App 同款 banner 图，头像和名称叠在 banner 左下角，名称后加三角符号、点名称进个人页，顶部不再显示「我的」标题\n- 源图标更新为行书「知」（图标换新链接，刷新源即可看到新图标）\n- 源更新内容只显示当前版本，历史版本保留在源里\n- 修复已收藏回答底部收藏按钮无变化：收藏状态多位置解析，已收藏显示实心橙星和「已收藏」\n- 新增缓存上限设置（默认 500 MB，可选 100 MB/200 MB/1 GB/2 GB/不限制），超过上限启动时自动清理\n- 「我的」页版本、协议和声明收进「关于」，版本号改为显示 App 实际版本\n- 修复回答页长标题溢出顶部栏压到状态栏：改自绘顶部栏，标题多行向下展开\n- 回答页改上下滑动切换：正文滚到底继续上滑看下一个、滚到顶下拉看上一个；右边缘加可拖动位置的下滑按钮，点按看下一个回答，长回答不用滑到底；去掉左上角返回按钮，左边缘向右滑返回"
+        }
+      ]
+    },
+    {
+      "buildVersion": "14",
+      "bundleIdentifier": "com.ggjff.zupu",
+      "developerName": "ggjff",
+      "downloadURL": "https://github.com/ggjff/zupu/releases/download/v0.1.14/Zupu.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zupu/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.14",
+      "localizedDescription": "原生 SwiftUI 虎扑足球客户端（只看不发）：国际足球 / 中国足球专区、帖子流、帖子详情、亮评与回复。最低 iOS 18.4。",
+      "name": "足扑",
+      "size": 237094,
+      "version": "0.1.14",
+      "versionDate": "2026-12-15T22:25:18Z",
+      "versions": [
+        {
+          "version": "0.1.14",
+          "buildVersion": "14",
+          "date": "2026-12-15T22:25:18Z",
+          "downloadURL": "https://github.com/ggjff/zupu/releases/download/v0.1.14/Zupu.ipa",
+          "size": 237094,
+          "localizedDescription": "- 首版：虎扑足球专区只看不发客户端（国际足球 / 中国足球）\n- 专区列表、常用专区收藏置顶、帖子流翻页\n- 帖子详情图文、亮评、全部回复翻页\n- 深浅模式与正文字号设置"
+        }
+      ]
+    },
+    {
+      "buildVersion": "4",
+      "bundleIdentifier": "com.ggjff.jianya",
+      "developerName": "ggjff",
+      "downloadURL": "https://github.com/ggjff/jianya/releases/download/v0.1.4/Jianya.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/jianya/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.4",
+      "localizedDescription": "原生 SwiftUI 喜马拉雅第三方客户端（只听不发）：分类发现、搜索、专辑曲目、后台播放。最低 iOS 18.4。",
+      "name": "简雅",
+      "size": 654131,
+      "version": "0.1.4",
+      "versionDate": "2026-12-15T18:20:59Z",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "buildVersion": "4",
+          "date": "2026-12-15T18:20:59Z",
+          "downloadURL": "https://github.com/ggjff/jianya/releases/download/v0.1.4/Jianya.ipa",
+          "size": 654131,
+          "localizedDescription": "- 首版：喜马拉雅只听不发客户端（分类发现、搜索专辑/声音）\n- 专辑曲目分页、正倒序、播放全部\n- 播放器：后台播放、锁屏控制、倍速、上下集\n- 本地收藏专辑与播放历史、深浅模式"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
